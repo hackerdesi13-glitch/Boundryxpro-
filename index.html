@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BoundaryXPro - Cricket Predictions</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#07130f;
+ color:white;
+}
+header{
+ background:#10251b;
+ padding:20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:2px solid #20d477;
+}
+.logo{font-size:23px;font-weight:bold;color:#20d477}
+.hero{text-align:center;padding:45px 15px}
+.hero h1{font-size:34px;margin:8px}
+.hero p{color:#aabbb1}
+.tag{color:#20d477}
+.container{padding:15px;max-width:700px;margin:auto}
+.card{
+ background:#14251e;
+ border:1px solid #294b39;
+ border-radius:15px;
+ padding:20px;
+ margin-bottom:18px;
+}
+.match{display:flex;justify-content:space-around;
+ align-items:center;text-align:center;margin:22px 0}
+.team{font-size:20px;font-weight:bold}
+.vs{color:#20d477;font-weight:bold}
+button{
+ background:#19bd69;
+ color:#04140b;
+ border:0;
+ padding:13px 18px;
+ border-radius:9px;
+ font-weight:bold;
+ cursor:pointer;
+ margin:5px;
+}
+button:hover{background:#48eb96}
+.result{color:#20d477;font-weight:bold}
+footer{text-align:center;color:#82958a;padding:25px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">🏏 BoundaryXPro</div>
+ <div>CRICKET HUB</div>
+</header>
+
+<section class="hero">
+ <div class="tag">WELCOME TO BOUNDARYXPRO</div>
+ <h1>Predict. Play. Celebrate.</h1>
+ <p>Your cricket prediction destination.</p>
+</section>
+
+<main class="container">
+ <div class="card">
+  <h2>🏆 Featured Match</h2>
+  <p class="tag">DEMO MATCH · NOT LIVE DATA</p>
+  <div class="match">
+   <div class="team">🇮🇳<br>India</div>
+   <div class="vs">VS</div>
+   <div class="team">🇦🇺<br>Australia</div>
+  </div>
+  <h3>Who will win?</h3>
+  <button onclick="predict('India')">India 🇮🇳</button>
+  <button onclick="predict('Australia')">Australia 🇦🇺</button>
+  <p id="result" class="result"></p>
+ </div>
+
+ <div class="card">
+  <h2>📊 Cricket Features</h2>
+  <p>🏏 Match Predictions</p>
+  <p>📈 Team Statistics</p>
+  <p>⭐ Player Performance</p>
+  <p>📅 Match Schedule</p>
+  <p>🏆 Prediction Leaderboard</p>
+ </div>
+
+ <div class="card">
+  <h2>About BoundaryXPro</h2>
+  <p>BoundaryXPro is a cricket fan platform for match predictions, cricket statistics and match information.</p>
+ </div>
+</main>
+
+<footer>
+ <p>BoundaryXPro © 2026</p>
+ <p>For entertainment only. No real-money betting.</p>
+ <p>Predictions are not guaranteed.</p>
+</footer>
+
+<script>
+function predict(team){
+ document.getElementById("result").innerText =
+ "Your demo prediction: " + team + " selected!";
+}
+</script>
+</body>
+</html>
